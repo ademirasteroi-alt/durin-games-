@@ -1,0 +1,6 @@
+git init
+git add .
+git commit -m "Add Durin game with highscore"
+git branch -M main
+git remote add origin https://github.com/ademirasteroi-alt/durin-games.git
+git push -u origin main
